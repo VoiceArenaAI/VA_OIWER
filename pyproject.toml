@@ -1,0 +1,38 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "va_oiwer"
+version = "0.1.0"
+description = "Orthographically Informed Word Error Rate (OIWER) for Indic ASR, with a fast Rust core"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "VoiceArenaAI" }]
+keywords = ["wer", "asr", "speech", "indic", "word-error-rate", "lattice", "oiwer"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Rust",
+    "Topic :: Scientific/Engineering",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "indic-nlp-library",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/VoiceArenaAI/VA_OIWER"
+Repository = "https://github.com/VoiceArenaAI/VA_OIWER"
+Issues = "https://github.com/VoiceArenaAI/VA_OIWER/issues"
+
+[tool.maturin]
+# Mixed Rust/Python layout: pure-Python lives under python/, the compiled
+# extension is placed at va_oiwer._oiwer_core.
+python-source = "python"
+module-name = "va_oiwer._oiwer_core"
+features = ["pyo3/extension-module"]

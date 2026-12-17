@@ -1,0 +1,854 @@
+[
+  {
+    "hypothesis": "नमस्ते दुनिया",
+    "reference_lists": [
+      [
+        "नमस्ते"
+      ],
+      [
+        "दुनिया",
+        "विश्व"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "नमस्ते",
+        "दुनिया"
+      ],
+      "final_r": [
+        "नमस्ते",
+        "दुनिया"
+      ],
+      "final_ops": [
+        "c",
+        "c"
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "total_reference_words": 2,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "नमस्ते"
+        ],
+        [
+          "दुनिया",
+          "विश्व"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "",
+    "reference_lists": [
+      [
+        "नमस्ते"
+      ],
+      [
+        "दुनिया"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 100.0,
+      "final_h": [
+        " ",
+        " "
+      ],
+      "final_r": [
+        "नमस्ते",
+        "दुनिया"
+      ],
+      "final_ops": [
+        "d",
+        "d"
+      ],
+      "counts": [
+        0,
+        2,
+        0
+      ],
+      "total_reference_words": 2,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "नमस्ते"
+        ],
+        [
+          "दुनिया"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "नमस्ते दुनिया",
+    "reference_lists": [],
+    "language": "hindi",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "नमस्ते",
+        "दुनिया"
+      ],
+      "final_r": [
+        " ",
+        " "
+      ],
+      "final_ops": [
+        "i",
+        "i"
+      ],
+      "counts": [
+        2,
+        0,
+        0
+      ],
+      "total_reference_words": 0,
+      "final_metadata": [],
+      "standardized_reference_lists": []
+    }
+  },
+  {
+    "hypothesis": "hello world",
+    "reference_lists": [
+      [
+        "hello world",
+        "hello"
+      ],
+      [
+        "planet"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 33.33333333333333,
+      "final_h": [
+        "hello",
+        "world",
+        " "
+      ],
+      "final_r": [
+        "hello",
+        "world",
+        "planet"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "d"
+      ],
+      "counts": [
+        0,
+        1,
+        0
+      ],
+      "total_reference_words": 3,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "hello world",
+          "hello"
+        ],
+        [
+          "planet"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "एक दो तीन",
+    "reference_lists": [
+      [
+        "एक",
+        "1"
+      ],
+      [
+        "दो"
+      ],
+      [
+        "तीन",
+        "3"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "एक",
+        "दो",
+        "तीन"
+      ],
+      "final_r": [
+        "एक",
+        "दो",
+        "तीन"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "c"
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "total_reference_words": 3,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "एक",
+          "1"
+        ],
+        [
+          "दो"
+        ],
+        [
+          "तीन",
+          "3"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "a b c d e",
+    "reference_lists": [
+      [
+        "a b",
+        "a"
+      ],
+      [
+        "e"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 66.66666666666666,
+      "final_h": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "final_r": [
+        "a",
+        "b",
+        " ",
+        " ",
+        "e"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "i",
+        "i",
+        "c"
+      ],
+      "counts": [
+        2,
+        0,
+        0
+      ],
+      "total_reference_words": 3,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "a b",
+          "a"
+        ],
+        [
+          "e"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "سلام دنیا",
+    "reference_lists": [
+      [
+        "سلام دنیا",
+        "سلام"
+      ],
+      [
+        "test"
+      ]
+    ],
+    "language": "urdu",
+    "expected": {
+      "score": 33.33333333333333,
+      "final_h": [
+        "سلام",
+        "دنیا",
+        " "
+      ],
+      "final_r": [
+        "سلام",
+        "دنیا",
+        "test"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "d"
+      ],
+      "counts": [
+        0,
+        1,
+        0
+      ],
+      "total_reference_words": 3,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "سلام دنیا",
+          "سلام"
+        ],
+        [
+          "test"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "ನಮಸ್ಕಾರ ಜಗತ್ತು",
+    "reference_lists": [
+      [
+        "ನಮಸ್ಕಾರ"
+      ],
+      [
+        "ಜಗತ್ತು",
+        "ಪ್ರಪಂಚ"
+      ]
+    ],
+    "language": "kannada",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "ನಮಸ್ಕಾರ",
+        "ಜಗತ್ತು"
+      ],
+      "final_r": [
+        "ನಮಸ್ಕಾರ",
+        "ಜಗತ್ತು"
+      ],
+      "final_ops": [
+        "c",
+        "c"
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "total_reference_words": 2,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "ನಮಸ್ಕಾರ"
+        ],
+        [
+          "ಜಗತ್ತು",
+          "ಪ್ರಪಂಚ"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "the the cat",
+    "reference_lists": [
+      [
+        "the"
+      ],
+      [
+        "the"
+      ],
+      [
+        "cat",
+        "kitty"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "the",
+        "the",
+        "cat"
+      ],
+      "final_r": [
+        "the",
+        "the",
+        "cat"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "c"
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "total_reference_words": 3,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "the"
+        ],
+        [
+          "the"
+        ],
+        [
+          "cat",
+          "kitty"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "zzz yyy",
+    "reference_lists": [
+      [
+        "नमस्ते दुनिया",
+        "नमस्ते"
+      ],
+      [
+        "foo"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 100.0,
+      "final_h": [
+        "zzz",
+        "yyy"
+      ],
+      "final_r": [
+        "नमस्ते",
+        "foo"
+      ],
+      "final_ops": [
+        "s",
+        "s"
+      ],
+      "counts": [
+        0,
+        0,
+        2
+      ],
+      "total_reference_words": 2,
+      "final_metadata": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "नमस्ते दुनिया",
+          "नमस्ते"
+        ],
+        [
+          "foo"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "है ना जी फिल्में हैं बातें हैं",
+    "reference_lists": [
+      [
+        "है ना",
+        "हैं ना"
+      ],
+      [
+        "जी"
+      ],
+      [
+        "फिल्में"
+      ],
+      [
+        "हैं"
+      ],
+      [
+        "बातें"
+      ],
+      [
+        "हैं"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "है",
+        "ना",
+        "जी",
+        "फिल्में",
+        "हैं",
+        "बातें",
+        "हैं"
+      ],
+      "final_r": [
+        "है",
+        "ना",
+        "जी",
+        "फिल्में",
+        "हैं",
+        "बातें",
+        "हैं"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "c",
+        "c",
+        "c",
+        "c",
+        "c"
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "total_reference_words": 7,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "है ना",
+          "हैं ना"
+        ],
+        [
+          "जी"
+        ],
+        [
+          "फिल्में"
+        ],
+        [
+          "हैं"
+        ],
+        [
+          "बातें"
+        ],
+        [
+          "हैं"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "कल कैसे हम लोग",
+    "reference_lists": [
+      [
+        "कल",
+        "कल हम"
+      ],
+      [
+        "कैसे"
+      ],
+      [
+        "हम"
+      ],
+      [
+        "लोग"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "कल",
+        "कैसे",
+        "हम",
+        "लोग"
+      ],
+      "final_r": [
+        "कल",
+        "कैसे",
+        "हम",
+        "लोग"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "c",
+        "c"
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "total_reference_words": 4,
+      "final_metadata": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "कल",
+          "कल हम"
+        ],
+        [
+          "कैसे"
+        ],
+        [
+          "हम"
+        ],
+        [
+          "लोग"
+        ]
+      ]
+    }
+  },
+  {
+    "hypothesis": "पहली बार घर",
+    "reference_lists": [
+      [
+        "पहली पहली",
+        "पहली"
+      ],
+      [
+        "बार"
+      ],
+      [
+        "घर"
+      ]
+    ],
+    "language": "hindi",
+    "expected": {
+      "score": 0.0,
+      "final_h": [
+        "पहली",
+        "बार",
+        "घर"
+      ],
+      "final_r": [
+        "पहली",
+        "बार",
+        "घर"
+      ],
+      "final_ops": [
+        "c",
+        "c",
+        "c"
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "total_reference_words": 3,
+      "final_metadata": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "standardized_reference_lists": [
+        [
+          "पहली पहली",
+          "पहली"
+        ],
+        [
+          "बार"
+        ],
+        [
+          "घर"
+        ]
+      ]
+    }
+  }
+]
